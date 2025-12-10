@@ -1,0 +1,10 @@
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\LambdaChampions.deps.json
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\LambdaChampions.runtimeconfig.json
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\LambdaChampions.pdb
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\Amazon.Lambda.APIGatewayEvents.dll
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\AWSSDK.Core.dll
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\AWSSDK.DynamoDBv2.dll
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\Newtonsoft.Json.dll
+C:\Users\Oscar Omar\RiderProjects\LambdaChampions\LambdaChampions\src\LambdaChampions\bin\Release\net8.0\publish\LambdaChampions.dll
